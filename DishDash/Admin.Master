@@ -1,0 +1,147 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="DishDash.Admin" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>DishDash | Control Panel</title>
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+body {
+    background-color: #f1f2f6;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #2f3542;
+}
+
+.admin-banner {
+    width: 1000px;
+    margin: 20px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    height: 150px;
+}
+
+.admin-banner img {
+    object-fit: cover;
+}
+
+ .admin-wrapper {
+     width: 1000px;
+     margin: 0 auto 50px auto;
+     display: flex;
+     gap: 25px;
+     align-items: flex-start;
+ }
+.admin-sidebar {
+    width: 250px;
+    background-color: #2f3542;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.sidebar-title {
+    color: #ffa502;
+    font-weight: 800;
+    font-size: 20px;
+    text-align: center;
+    display: block;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #57606f;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.admin-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.admin-menu li {
+    margin-bottom: 10px;
+}
+
+.admin-menu a {
+    color: #ced4da;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    display: block;
+    padding: 12px 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background-color: rgba(255,255,255,0.03);
+    text-transform: uppercase;
+}
+
+.admin-menu a:hover {
+    background-color: #ffa502;
+    color: #2f3542;
+    transform: translateX(8px);
+    font-weight: 700;
+}
+
+.admin-main-content {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 35px;
+    min-height: 550px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid #dcdde1;
+}
+
+.view-site-link {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px dashed #57606f;
+}
+
+.view-site-link a {
+    color: #ff6b6b !important;
+    background: none !important;
+    text-transform: none !important;
+}
+
+.view-site-link a:hover {
+    color: #ffa502 !important;
+    transform: none !important;
+}
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        
+        <div class="admin-banner">
+            <asp:Image ID="Image1" runat="server" ImageUrl="~/images/AdminPanel.png" Height="303px" Width="1017px" />
+        </div>
+
+        <div class="admin-wrapper">
+            <div class="admin-sidebar">
+                <span class="sidebar-title">DASHBOARD</span>
+                <ul class="admin-menu">
+                    <li><a href="Categories.aspx">Categories</a></li>
+                    <li><a href="Meals.aspx">Meals</a></li>
+                    <li><a href="Comments.aspx">Comments</a></li>
+                    <li><a href="Messages.aspx">Messages</a></li>
+                    <li><a href="DailyMenuAdmin.aspx">Daily Menu</a></li>
+                    <li><a href="Suggestions.aspx">Suggestions</a></li>
+                    <li><a href="AboutUsAdmin.aspx">About Us</a></li>
+                    <li class="view-site-link">
+                        <a href="../User_Pages/Default.aspx">← Back to Website</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="admin-main-content">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+            </div>
+        </div>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Can\\Desktop\\DishDash\\DishDash\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B25788A3-9AC3-4E43-A39C-C79D71569C1D}|DishDash.csproj|c:\\users\\can\\desktop\\dishdash\\dishdash\\administration\\admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B25788A3-9AC3-4E43-A39C-C79D71569C1D}|DishDash.csproj|solutionrelative:administration\\admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25788A3-9AC3-4E43-A39C-C79D71569C1D}|DishDash.csproj|c:\\users\\can\\desktop\\dishdash\\dishdash\\user_pages\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B25788A3-9AC3-4E43-A39C-C79D71569C1D}|DishDash.csproj|solutionrelative:user_pages\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\Can\\Desktop\\DishDash\\DishDash\\User_Pages\\Default.aspx",
+              "RelativeDocumentMoniker": "User_Pages\\Default.aspx",
+              "ToolTip": "C:\\Users\\Can\\Desktop\\DishDash\\DishDash\\User_Pages\\Default.aspx",
+              "RelativeToolTip": "User_Pages\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:33:10.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Admin.aspx",
+              "DocumentMoniker": "C:\\Users\\Can\\Desktop\\DishDash\\DishDash\\Administration\\Admin.aspx",
+              "RelativeDocumentMoniker": "Administration\\Admin.aspx",
+              "ToolTip": "C:\\Users\\Can\\Desktop\\DishDash\\DishDash\\Administration\\Admin.aspx",
+              "RelativeToolTip": "Administration\\Admin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-03T23:42:53.613Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

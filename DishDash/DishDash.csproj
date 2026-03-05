@@ -1,0 +1,398 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B25788A3-9AC3-4E43-A39C-C79D71569C1D}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DishDash</RootNamespace>
+    <AssemblyName>DishDash</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44382</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Administration\AboutUsAdmin.aspx" />
+    <Content Include="Administration\Admin.aspx" />
+    <Content Include="Administration\ArrangeMeal.aspx" />
+    <Content Include="Administration\Categories.aspx" />
+    <Content Include="Administration\CategoryAdminDetail.aspx" />
+    <Content Include="Administration\CommentDetail.aspx" />
+    <Content Include="Administration\Comments.aspx" />
+    <Content Include="Administration\DailyMenuAdmin.aspx">
+      <BrowseToURL>~/Administration/DailyMenuAdmin.aspx</BrowseToURL>
+    </Content>
+    <Content Include="Administration\Meals.aspx" />
+    <Content Include="Administration\MessageDetail.aspx" />
+    <Content Include="Administration\Messages.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Icons\delete.png" />
+    <Content Include="Icons\edit.png" />
+    <Content Include="Icons\read.png" />
+    <Content Include="images\AboutUs.png" />
+    <Content Include="images\AdminPanel.png" />
+    <Content Include="images\Apple Pie.jpg" />
+    <Content Include="images\Avocado Toast.jpg" />
+    <Content Include="images\Baked Halibut.jpg" />
+    <Content Include="images\Banana Bread.jpg" />
+    <Content Include="images\Beef Steak.jpg" />
+    <Content Include="images\Beef Tacos.jpg" />
+    <Content Include="images\Breakfast Burrito.jpg" />
+    <Content Include="images\Broccoli Cheddar.jpg" />
+    <Content Include="images\Brownies.jpg" />
+    <Content Include="images\Bruschetta.jpg" />
+    <Content Include="images\Caesar Salad.jpg" />
+    <Content Include="images\Calamari.jpg" />
+    <Content Include="images\Caprese Panini.jpg" />
+    <Content Include="images\Caprese Salad.jpg" />
+    <Content Include="images\Caprese Skewers.jpg" />
+    <Content Include="images\Cheesecake.jpg" />
+    <Content Include="images\Chicken Alfredo.jpg" />
+    <Content Include="images\Chicken Noodle.jpg" />
+    <Content Include="images\Chicken Tikka Masala.jpg" />
+    <Content Include="images\Chicken Wings.jpg" />
+    <Content Include="images\Chocolate Chip Cookies.jpg" />
+    <Content Include="images\Chocolate Mousse.jpg" />
+    <Content Include="images\Clam Chowder.jpg" />
+    <Content Include="images\Cobb Salad.jpg" />
+    <Content Include="images\Corn Chowder.jpg" />
+    <Content Include="images\Crab Cakes.jpg" />
+    <Content Include="images\Creme Brulee.jpg" />
+    <Content Include="images\Default.png" />
+    <Content Include="images\Deviled Eggs.jpg" />
+    <Content Include="images\default-meal.jpeg" />
+    <Content Include="images\Eggplant Parmesan.jpg" />
+    <Content Include="images\Eggs Benedict.jpg" />
+    <Content Include="images\Falafel Wrap.jpg" />
+    <Content Include="images\Fish Tacos.jpg" />
+    <Content Include="images\French Onion.jpg" />
+    <Content Include="images\French Toast.jpg" />
+    <Content Include="images\Garlic Bread.jpg" />
+    <Content Include="images\Greek Salad.jpg" />
+    <Content Include="images\Grilled Salmon.jpg" />
+    <Content Include="images\Guacamole.jpg" />
+    <Content Include="images\Hummus.jpg" />
+    <Content Include="images\Lasagna.jpg" />
+    <Content Include="images\Lemon Tart.jpg" />
+    <Content Include="images\Lentil Curry.jpg" />
+    <Content Include="images\Lentil Soup.jpg" />
+    <Content Include="images\Lobster Roll.jpg" />
+    <Content Include="images\Macaroni Salad.jpg" />
+    <Content Include="images\Margherita Pizza.jpg" />
+    <Content Include="images\Minestrone.jpg" />
+    <Content Include="images\Mushroom Risotto.jpg" />
+    <Content Include="images\Mushroom Soup.jpg" />
+    <Content Include="images\Mussels Marinara.jpg" />
+    <Content Include="images\Oatmeal.jpg" />
+    <Content Include="images\Omelette.jpg" />
+    <Content Include="images\Pancakes.jpg" />
+    <Content Include="images\Panna Cotta.jpg" />
+    <Content Include="images\Pasta Primavera.jpg" />
+    <Content Include="images\Pork Chops.jpg" />
+    <Content Include="images\Potato Leek.jpg" />
+    <Content Include="images\Potato Salad.jpg" />
+    <Content Include="images\Pumpkin Soup.jpg" />
+    <Content Include="images\Quinoa Salad.jpg" />
+    <Content Include="images\Roasted Chicken.jpg" />
+    <Content Include="images\Seafood Paella.jpg" />
+    <Content Include="images\Shakshuka.jpg" />
+    <Content Include="images\Shrimp Scampi.jpg" />
+    <Content Include="images\Smoothie Bowl.jpg" />
+    <Content Include="images\Spaghetti Bolognese.jpg" />
+    <Content Include="images\Spinach Dip.jpg" />
+    <Content Include="images\Spinach Salad.jpg" />
+    <Content Include="images\Spring Rolls.jpg" />
+    <Content Include="images\Stuffed Bell Peppers.jpg" />
+    <Content Include="images\Stuffed Mushrooms.jpg" />
+    <Content Include="images\Sweet Potato Fries.jpg" />
+    <Content Include="images\Tiramisu.jpg" />
+    <Content Include="images\Tomato Soup.jpg" />
+    <Content Include="images\Tuna Salad.jpg" />
+    <Content Include="images\Tuna Tartare.jpg" />
+    <Content Include="images\Vegetable Stir-fry.jpg" />
+    <Content Include="images\Veggie Burger.jpg" />
+    <Content Include="images\Waffles.jpg" />
+    <Content Include="images\Waldorf Salad.jpg" />
+    <Content Include="User_Pages\AboutUs.aspx" />
+    <Content Include="User_Pages\CategoryDetail.aspx" />
+    <Content Include="User_Pages\Contact.aspx" />
+    <Content Include="User_Pages\DailyMenu.aspx" />
+    <Content Include="User_Pages\Default.aspx" />
+    <Content Include="User_Pages\MealDetail.aspx" />
+    <Content Include="User_Pages\SuggestRecipe.aspx" />
+    <Content Include="Project.css" />
+    <Content Include="Administration\Suggestions.aspx" />
+    <Content Include="Administration\SuggestionDetail.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin.Master.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin.Master.designer.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\AboutUsAdmin.aspx.cs">
+      <DependentUpon>AboutUsAdmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\AboutUsAdmin.aspx.designer.cs">
+      <DependentUpon>AboutUsAdmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Admin.aspx.cs">
+      <DependentUpon>Admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\Admin.aspx.designer.cs">
+      <DependentUpon>Admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\ArrangeMeal.aspx.cs">
+      <DependentUpon>ArrangeMeal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\ArrangeMeal.aspx.designer.cs">
+      <DependentUpon>ArrangeMeal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Categories.aspx.cs">
+      <DependentUpon>Categories.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\Categories.aspx.designer.cs">
+      <DependentUpon>Categories.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\CategoryAdminDetail.aspx.cs">
+      <DependentUpon>CategoryAdminDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\CategoryAdminDetail.aspx.designer.cs">
+      <DependentUpon>CategoryAdminDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\CommentDetail.aspx.cs">
+      <DependentUpon>CommentDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\CommentDetail.aspx.designer.cs">
+      <DependentUpon>CommentDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Comments.aspx.cs">
+      <DependentUpon>Comments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\Comments.aspx.designer.cs">
+      <DependentUpon>Comments.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\DailyMenuAdmin.aspx.cs">
+      <DependentUpon>DailyMenuAdmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\DailyMenuAdmin.aspx.designer.cs">
+      <DependentUpon>DailyMenuAdmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Meals.aspx.cs">
+      <DependentUpon>Meals.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\Meals.aspx.designer.cs">
+      <DependentUpon>Meals.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\MessageDetail.aspx.cs">
+      <DependentUpon>MessageDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\MessageDetail.aspx.designer.cs">
+      <DependentUpon>MessageDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Messages.aspx.cs">
+      <DependentUpon>Messages.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\Messages.aspx.designer.cs">
+      <DependentUpon>Messages.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="User_Pages\AboutUs.aspx.cs">
+      <DependentUpon>AboutUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Pages\AboutUs.aspx.designer.cs">
+      <DependentUpon>AboutUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User_Pages\CategoryDetail.aspx.cs">
+      <DependentUpon>CategoryDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Pages\CategoryDetail.aspx.designer.cs">
+      <DependentUpon>CategoryDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User_Pages\Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Pages\Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User_Pages\DailyMenu.aspx.cs">
+      <DependentUpon>DailyMenu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Pages\DailyMenu.aspx.designer.cs">
+      <DependentUpon>DailyMenu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User_Pages\Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Pages\Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User_Pages\MealDetail.aspx.cs">
+      <DependentUpon>MealDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Pages\MealDetail.aspx.designer.cs">
+      <DependentUpon>MealDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User_Pages\SuggestRecipe.aspx.cs">
+      <DependentUpon>SuggestRecipe.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Pages\SuggestRecipe.aspx.designer.cs">
+      <DependentUpon>SuggestRecipe.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="sqlclass.cs" />
+    <Compile Include="Administration\Suggestions.aspx.cs">
+      <DependentUpon>Suggestions.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\Suggestions.aspx.designer.cs">
+      <DependentUpon>Suggestions.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\SuggestionDetail.aspx.cs">
+      <DependentUpon>SuggestionDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Administration\SuggestionDetail.aspx.designer.cs">
+      <DependentUpon>SuggestionDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User.Master.cs">
+      <DependentUpon>User.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User.Master.designer.cs">
+      <DependentUpon>User.Master</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin.Master" />
+    <None Include="packages.config" />
+    <Content Include="User.Master" />
+    <Content Include="README.md" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Models\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>59040</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44382/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
