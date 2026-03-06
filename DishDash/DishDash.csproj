@@ -175,7 +175,6 @@
     <Content Include="User_Pages\Default.aspx" />
     <Content Include="User_Pages\MealDetail.aspx" />
     <Content Include="User_Pages\SuggestRecipe.aspx" />
-    <Content Include="Project.css" />
     <Content Include="Administration\Suggestions.aspx" />
     <Content Include="Administration\SuggestionDetail.aspx" />
     <Content Include="Web.config" />
@@ -345,7 +344,6 @@
     <Content Include="Admin.Master" />
     <None Include="packages.config" />
     <Content Include="User.Master" />
-    <Content Include="README.md" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
